@@ -20,7 +20,7 @@ app.use(bodyParser.json());
 app.use(logger('dev'));
 
 app.use('/api', DaduController);
-app.use('/extapi', AIController);
+// app.use('/extapi', AIController);
 
 app.get("/", (req, res) => {
     res.send("Express on Vercel, yay");
